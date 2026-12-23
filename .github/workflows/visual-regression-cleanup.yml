@@ -11,4 +11,4 @@ jobs:
   tests:
     uses: city-of-helsinki/drupal-gh-actions/.github/workflows/visual-regression-cleanup.yml@main
     with:
-      repository: city-of-helsinki/helsinki-paatokset-visual-regression
+      repository: city-of-helsinki/helsinki-paatokset
