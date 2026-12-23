@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <!-- Disable Cache -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+
+    <title>BackstopJS Report</title>
+
+    <style>
+      @font-face {
+          font-family: 'latoregular';
+          src: url('./assets/fonts/lato-regular-webfont.woff2') format('woff2'),
+              url('./assets/fonts/lato-regular-webfont.woff') format('woff');
+          font-weight: 400;
+          font-style: normal;
+      }
+      @font-face {
+          font-family: 'latobold';
+          src: url('./assets/fonts/lato-bold-webfont.woff2') format('woff2'),
+              url('./assets/fonts/lato-bold-webfont.woff') format('woff');
+          font-weight: 700;
+          font-style: normal;
+      }
+
+      .ReactModal__Body--open {
+          overflow: hidden;
+      }
+      .ReactModal__Body--open .header {
+        display: none;
+      }
+
+    </style>
+  </head>
+  <body style="background-color: #E2E7EA">
+    
+    <div class="summary summary--failed">
+      <strong>0 of 60 tests passed and 60 failed.</strong> Only failed tests and their images are published.
+    </div>
+    <style>
+      .summary { margin: 0 30px 20px; padding: 16px 25px; font-family: latoregular, sans-serif; font-size: 16px; color: #fff; }
+      .summary strong { font-family: latobold, sans-serif; }
+      .summary--passed { background: #6fac29; }
+      .summary--failed { background: #f44336; }
+    </style>
+    <div id="root">
+
+    </div>
+    <script>
+      function report (report) { // eslint-disable-line no-unused-vars
+        window.tests = report;
+      }
+    </script>
+    <script src="config.js"></script>
+    <script src="index_bundle.js"></script>
+    <script>document.querySelector('.header').after(document.querySelector('.summary'));</script>
+  </body>
+</html>
