@@ -35,6 +35,16 @@
     </style>
   </head>
   <body style="background-color: #E2E7EA">
+    
+    <div class="summary summary--failed">
+      <strong>0 of 60 tests passed and 60 failed.</strong> Only failed tests and their images are published.
+    </div>
+    <style>
+      .summary { margin: 0 30px 20px; padding: 16px 25px; font-family: latoregular, sans-serif; font-size: 16px; color: #fff; }
+      .summary strong { font-family: latobold, sans-serif; }
+      .summary--passed { background: #6fac29; }
+      .summary--failed { background: #f44336; }
+    </style>
     <div id="root">
 
     </div>
@@ -45,5 +55,6 @@
     </script>
     <script src="config.js"></script>
     <script src="index_bundle.js"></script>
+    <script>document.querySelector('.header').after(document.querySelector('.summary'));</script>
   </body>
 </html>
